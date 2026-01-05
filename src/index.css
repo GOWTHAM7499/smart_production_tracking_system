@@ -1,0 +1,11 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-top: 80px; /* ONLY spacing needed */
+  background-color: #020617;
+  overflow-x: hidden; /* ⬅ prevents side scroll */
+}

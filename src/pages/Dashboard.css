@@ -1,0 +1,163 @@
+.dashboard-page { 
+  min-height: 100vh;
+  padding: 40px;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  color: white;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================= HEADER ================= */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  gap: 20px;
+}
+
+/* Headings */
+.title {
+  margin-top: 0;      /* ✅ IMPORTANT */
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #cbd5f5;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* ================= SEARCH BAR ================= */
+.dashboard-search {
+  width: 260px;              /* exact width */
+  height: 42px;              /* exact height */
+  padding: 0 16px;           /* vertical center */
+  border-radius: 999px;      /* pill shape */
+  border: 1px solid #334155; /* soft border */
+  background: #1e293b;       /* dark blue */
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* Placeholder */
+.dashboard-search::placeholder {
+  color: #94a3b8;
+}
+
+/* Focus effect */
+.dashboard-search:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56,189,248,0.25);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .dashboard-search {
+    width: 100%;
+  }
+}
+
+
+/* ================= KPI CARDS ================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-bottom: 45px;
+}
+
+.card {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.card h2 {
+  margin: 14px 0 6px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.card span {
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+/* KPI Colors */
+.green h2 { color: #22c55e; }
+.yellow h2 { color: #facc15; }
+.red h2 { color: #f87171; }
+
+/* ================= TABLE ================= */
+.table-card {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  color: #94a3b8;
+  font-weight: 500;
+  padding-bottom: 12px;
+  font-size: 14px;
+}
+
+td {
+  padding: 14px 0;
+  border-top: 1px solid rgba(255,255,255,0.07);
+  font-size: 15px;
+}
+
+/* Empty table text */
+tbody td[colspan] {
+  color: #94a3b8;
+  padding: 22px 0;
+  font-style: italic;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-search {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

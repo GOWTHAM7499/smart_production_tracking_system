@@ -1,0 +1,159 @@
+/* ================= PAGE ================= */
+.production-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  margin-top: 0;      /* ✅ IMPORTANT */
+  margin-bottom: 10px;
+}
+
+
+.subtitle {
+  color: #cbd5f5;
+  margin-bottom: 30px;
+}
+
+/* ================= CARD ================= */
+.entry-card {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1);
+}
+
+/* ================= MESSAGE ALERTS ================= */
+.msg {
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ✅ SUCCESS */
+.msg.success {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+}
+
+/* ❌ ERROR */
+.msg.error {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+/* ================= GRID ================= */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 40px;
+  row-gap: 32px;
+  margin-bottom: 30px;
+}
+
+/* Each field container */
+.form-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ================= LABEL ================= */
+label {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #cbd5f5;
+}
+
+/* ================= INPUTS ================= */
+input,
+select {
+  width: 100%;
+  max-width: 420px;
+  height: 40px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: #020617;
+  color: white;
+  outline: none;
+}
+
+/* Focus */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #38bdf8;
+}
+
+/* ================= TEXTAREA ================= */
+textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: #020617;
+  color: white;
+  resize: none;
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* ================= NOTES ================= */
+.full-width {
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+/* ================= BUTTON ================= */
+.save-btn {
+  padding: 14px 36px;
+  background: linear-gradient(90deg, #0ea5e9, #2563eb);
+  border: none;
+  border-radius: 24px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  opacity: 0.9;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .form-grid > div {
+    align-items: stretch;
+  }
+
+  label,
+  input,
+  select {
+    max-width: 100%;
+  }
+
+  .production-page {
+    padding: 20px;
+  }
+}

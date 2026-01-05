@@ -1,0 +1,154 @@
+.reports-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= HEADER ================= */
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 30px;
+}
+
+.title {
+  margin-top: 0;      /* ✅ IMPORTANT */
+  margin-bottom: 10px;
+}
+
+
+.subtitle {
+  color: #cbd5f5;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+/* ================= SEARCH BAR ================= */
+.dashboard-search {
+  width: 260px;                 /* exact width */
+  height: 44px;                 /* exact height */
+  padding: 0 16px 0 44px;       /* left space for icon */
+  border-radius: 999px;         /* pill shape */
+  border: 1px solid rgba(255,255,255,0.15);
+  background: #020617;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* Placeholder */
+.dashboard-search::placeholder {
+  color: #94a3b8;
+}
+
+/* Focus effect */
+.dashboard-search:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56,189,248,0.25);
+}
+
+
+/* ================= KPI CARDS ================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1);
+}
+
+.card p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.card h2 {
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+/* KPI COLORS */
+.green h2 { color: #22c55e; }
+.yellow h2 { color: #facc15; }
+.red h2 { color: #f87171; }
+
+/* ================= TABLE ================= */
+.table-card {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1);
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.table-card h2 {
+  font-size: 22px;
+}
+
+/* TABLE STYLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  color: #94a3b8;
+  padding-bottom: 12px;
+  font-size: 14px;
+}
+
+td {
+  padding: 14px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 15px;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+.download-btn:hover {
+  opacity: 0.85;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .reports-page {
+    padding: 20px;
+  }
+
+  .reports-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .dashboard-search {
+    width: 100%;
+  }
+}

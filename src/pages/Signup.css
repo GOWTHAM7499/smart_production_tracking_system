@@ -1,0 +1,50 @@
+.signup-page {
+  height: 100vh;
+  display: flex;
+  background: linear-gradient(violet, black);
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.signup-card {
+  width: 350px;
+  background: #fdfdf9;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.signup-card h2 {
+  margin-bottom: 5px;
+}
+
+.signup-card p {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.signup-card input {
+  width: 80%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 8px;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: greenyellow;
+  color: black;
+  border: none;
+  border-radius: 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background: green;
+}
