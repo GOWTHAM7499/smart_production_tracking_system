@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import "./Signup.css";
+import API_BASE_URL from "../config/api";
 
 function Signup() {
   const navigate = useNavigate();
@@ -21,7 +22,7 @@ function Signup() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/api/auth/register",
+       `${API_BASE_URL}/api/auth/register`,
         {
           method: "POST",
           headers: {

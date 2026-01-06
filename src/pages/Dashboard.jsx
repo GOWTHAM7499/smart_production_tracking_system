@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./Dashboard.css";
+import API_BASE_URL from "../config/api";
 
 function Dashboard() {
   const [summary, setSummary] = useState({
@@ -20,7 +21,7 @@ function Dashboard() {
 
   const fetchSummary = async () => {
     try {
-      const res = await fetch("http://localhost:8080/api/dashboard/summary");
+      const res = await fetch(`${API_BASE_URL}/api/dashboard/summary`);
       if (!res.ok) return;
       const data = await res.json();
       setSummary(data);
@@ -31,7 +32,7 @@ function Dashboard() {
 
   const fetchTable = async () => {
     try {
-      const res = await fetch("http://localhost:8080/api/dashboard/active-stages");
+      const res = await fetch(`${API_BASE_URL}/api/dashboard/active-stages`);
       if (!res.ok) return;
       const data = await res.json();
       setRows(data);

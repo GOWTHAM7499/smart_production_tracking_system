@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./Reports.css";
+import API_BASE_URL from "../config/api";
 
 function Reports() {
   const [summary, setSummary] = useState({
@@ -19,7 +20,7 @@ function Reports() {
 
   const fetchSummary = async () => {
     try {
-      const res = await fetch("http://localhost:8080/api/reports/summary");
+      const res = await fetch(`${API_BASE_URL}/api/reports/summary`);
       if (!res.ok) return;
       const data = await res.json();
       setSummary(data);
@@ -30,7 +31,7 @@ function Reports() {
 
   const fetchMachines = async () => {
     try {
-      const res = await fetch("http://localhost:8080/api/reports/machine");
+      const res = await fetch(`${API_BASE_URL}/api/reports/machine`);
       if (!res.ok) return;
       const data = await res.json();
       setMachines(data);

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./ProductionEntry.css";
+import API_BASE_URL from "../config/api";
 
 function ProductionEntry() {
   const [productionDate, setProductionDate] = useState(""); // ✅ calendar-based date
@@ -24,7 +25,7 @@ function ProductionEntry() {
     }
 
     try {
-      const response = await fetch("http://localhost:8080/api/production", {
+      const response = await fetch(`${API_BASE_URL}/api/production`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
